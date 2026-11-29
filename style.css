@@ -1,0 +1,31 @@
+@font-face{font-family:'Texturina';font-style:normal;font-weight:100 900;font-display:swap;src:url('Texturina-VariableFont_opsz_wght.ttf') format('truetype')}
+@font-face{font-family:'Texturina';font-style:italic;font-weight:100 900;font-display:swap;src:url('Texturina-Italic-VariableFont_opsz_wght.ttf') format('truetype')}
+@font-face{font-family:'Grenze';font-style:normal;font-weight:100 900;font-display:swap;src:url('Grenze-VariableFont_wght.ttf') format('truetype')}
+:root{--ink:#1d1a17;--muted:#5a4c40;--rubric:#8c2a21;--paper:#efe3d2;--night:#11100f;--vellum:#e8dfd7;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.6 'Texturina',Georgia,serif}
+.top{display:flex;justify-content:center;padding:28px 16px 18px}
+.top img{width:min(260px,70vw);height:auto}
+main{max-width:720px;margin:0 auto 48px;background:var(--paper) url('paper.webp') center/cover;border-radius:14px;
+  padding:clamp(24px,5vw,48px) max(20px, env(safe-area-inset-left,0px));box-shadow:0 10px 40px rgba(0,0,0,.45)}
+@media (max-width:760px){ main{margin:0 12px 32px} }
+h1{font:700 clamp(30px,6vw,40px)/1.15 'Grenze',Georgia,serif;margin:0 0 6px;text-wrap:balance}
+h2{font:700 22px/1.25 'Grenze',Georgia,serif;margin:30px 0 6px;color:var(--rubric)}
+p,li{max-width:62ch}
+ul{padding-left:1.2em}
+li{margin:4px 0}
+li::marker{color:var(--rubric)}
+.lede{font-style:italic;color:var(--muted);margin-top:0}
+a{color:var(--rubric);text-underline-offset:3px}
+.app{display:flex;gap:16px;align-items:center;margin:4px 0 18px}
+.app img{width:72px;height:72px;border-radius:16px;flex:none}
+.app b{font:700 22px/1.2 'Grenze',Georgia,serif;display:block}
+.app span{color:var(--muted);font-size:15px}
+dl{margin:0}
+dt{font-weight:700;margin-top:16px}
+dd{margin:2px 0 0}
+.mail{display:inline-block;text-decoration:none;font:600 18px 'Texturina',Georgia,serif;background:rgba(140,42,33,.08);border:1px solid rgba(140,42,33,.35);padding:6px 14px;border-radius:999px;user-select:all}
+footer{text-align:center;color:#a89a8c;font-size:14px;padding:0 16px 40px}
+footer a{color:#d8c8b6}
+.small{font-size:14px;color:var(--muted)}
