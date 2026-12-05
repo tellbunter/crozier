@@ -29,3 +29,7 @@ dd{margin:2px 0 0}
 footer{text-align:center;color:#a89a8c;font-size:14px;padding:0 16px 40px}
 footer a{color:#d8c8b6}
 .small{font-size:14px;color:var(--muted)}
+.store{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:22px 0}
+.store a{display:inline-block;line-height:0}
+.store img{width:160px;height:auto}
+.store em{color:var(--muted)}
